@@ -1,1 +1,1 @@
->just like make game
+* >just like make game
